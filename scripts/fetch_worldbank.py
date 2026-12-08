@@ -1,11 +1,15 @@
-"""World Bank WDI series for Japan (no key needed)."""
+"""World Bank WDI series for Japan, Korea and China (no key needed).
+
+Stands in for subgroup 1's GDP and employment figures until the group shares its own files: the same WDI codes,
+so the definitions match if subgroup 1 also used the World Bank.
+"""
 import json
 
 import pandas as pd
 
-from common import RAW, get, save_tidy
+from common import BACKGROUND, COUNTRIES, JAPAN, RAW, get, save_tidy
 
-API = "https://api.worldbank.org/v2/country/JPN/indicator/{code}"
+API = "https://api.worldbank.org/v2/country/{country}/indicator/{code}"
 YEARS = "1960:2025"
 
 # code: (indicator, unit)
@@ -29,41 +33,43 @@ INDICATORS = {
 }
 
 
-def fetch(code: str) -> list[dict]:
-    """Return the series, reusing data/raw/worldbank/<code>.json if saved. Delete that folder to refresh."""
-    out = RAW / "worldbank" / f"{code}.json"
+def fetch(code: str, country: str) -> list[dict]:
+    """Return the series, reusing data/raw/worldbank/<code>_<country>.json if saved. Delete that folder to refresh."""
+    out = RAW / "worldbank" / f"{code}_{country}.json"
+    legacy = RAW / "worldbank" / f"{code}.json"  # Japan-only cache from before the script covered three countries
+    if country == JAPAN and legacy.exists() and not out.exists():
+        legacy.rename(out)
     if out.exists():
         payload = json.loads(out.read_text())
     else:
-        payload = get(API.format(code=code), params={"format": "json", "date": YEARS, "per_page": 500}).json()
+        payload = get(API.format(country=country, code=code),
+                      params={"format": "json", "date": YEARS, "per_page": 500}).json()
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(json.dumps(payload, ensure_ascii=False, indent=1))
     if len(payload) < 2 or payload[1] is None:
-        raise RuntimeError(f"World Bank returned no data for {code}: {payload[0]}")
+        raise RuntimeError(f"World Bank returned no data for {code} {country}: {payload[0]}")
     return [r for r in payload[1] if r["value"] is not None]
 
 
 def main() -> None:
     rows = []
     for code, (indicator, unit) in INDICATORS.items():
-        records = fetch(code)
-        rows += [{"indicator": indicator, "unit": unit, "period": int(r["date"]), "value": r["value"]} for r in records]
-        print(f"{code}: {len(records)} years")
+        for country in COUNTRIES:
+            records = fetch(code, country)
+            rows += [{"country": country, "indicator": indicator, "unit": unit, "period": int(r["date"]),
+                      "value": r["value"]} for r in records]
+            print(f"{code} {country}: {len(records)} years")
     df = pd.DataFrame(rows)
 
     # GDP per working-age person has no published series, so derive it.
-    wide = df.pivot(index="period", columns="indicator", values="value")
-    derived = (wide["GDP, PPP"] / wide["Working-age population (15-64)"]).dropna()
-    df = pd.concat([df, pd.DataFrame({
-        "indicator": "GDP per working-age person, PPP (derived)",
-        "unit": "constant 2021 international $",
-        "period": derived.index,
-        "value": derived.values,
-    })])
+    wide = df.pivot(index=["country", "period"], columns="indicator", values="value")
+    derived = (wide["GDP, PPP"] / wide["Working-age population (15-64)"]).dropna().reset_index(name="value")
+    df = pd.concat([df, derived.assign(indicator="GDP per working-age person, PPP (derived)",
+                                       unit="constant 2021 international $")])
 
     df["source"] = "World Bank WDI"
     df["sector"], df["sector_en"], df["level"] = "合計", "Total", 0
-    save_tidy(df.sort_values(["indicator", "period"]), "worldbank_japan")
+    save_tidy(df.sort_values(["country", "indicator", "period"]), f"{BACKGROUND}/worldbank")
 
 
 if __name__ == "__main__":

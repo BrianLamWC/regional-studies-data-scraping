@@ -1,0 +1,127 @@
+country,source,indicator,sector,sector_en,level,period,value,unit,sex,age
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,61.69,% (computed from long-form sample counts),Female,16+
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,29.73,% (computed from long-form sample counts),Female,16-19
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,64.95,% (computed from long-form sample counts),Female,20-24
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,78.71,% (computed from long-form sample counts),Female,25-29
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,80.57,% (computed from long-form sample counts),Female,30-34
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,81.94,% (computed from long-form sample counts),Female,35-39
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,82.62,% (computed from long-form sample counts),Female,40-44
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,78.01,% (computed from long-form sample counts),Female,45-49
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,61.49,% (computed from long-form sample counts),Female,50-54
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,53.29,% (computed from long-form sample counts),Female,55-59
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,40.29,% (computed from long-form sample counts),Female,60-64
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,27.4,% (computed from long-form sample counts),Female,65-69
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,13.73,% (computed from long-form sample counts),Female,70-74
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,5.54,% (computed from long-form sample counts),Female,75+
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,76.11,% (computed from long-form sample counts),Male,16+
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,32.07,% (computed from long-form sample counts),Male,16-19
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,71.78,% (computed from long-form sample counts),Male,20-24
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,92.82,% (computed from long-form sample counts),Male,25-29
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,95.01,% (computed from long-form sample counts),Male,30-34
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,95.04,% (computed from long-form sample counts),Male,35-39
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,94.69,% (computed from long-form sample counts),Male,40-44
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,93.13,% (computed from long-form sample counts),Male,45-49
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,87.75,% (computed from long-form sample counts),Male,50-54
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,79.04,% (computed from long-form sample counts),Male,55-59
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,57.8,% (computed from long-form sample counts),Male,60-64
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,44.53,% (computed from long-form sample counts),Male,65-69
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,25.42,% (computed from long-form sample counts),Male,70-74
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,11.2,% (computed from long-form sample counts),Male,75+
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,68.92,% (computed from long-form sample counts),Total,16+
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,30.94,% (computed from long-form sample counts),Total,16-19
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,68.35,% (computed from long-form sample counts),Total,20-24
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,85.72,% (computed from long-form sample counts),Total,25-29
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,87.84,% (computed from long-form sample counts),Total,30-34
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,88.57,% (computed from long-form sample counts),Total,35-39
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,88.71,% (computed from long-form sample counts),Total,40-44
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,85.63,% (computed from long-form sample counts),Total,45-49
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,74.83,% (computed from long-form sample counts),Total,50-54
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,66.21,% (computed from long-form sample counts),Total,55-59
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,49.14,% (computed from long-form sample counts),Total,60-64
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,36.01,% (computed from long-form sample counts),Total,65-69
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,19.52,% (computed from long-form sample counts),Total,70-74
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Employment rate,合计,All industries,0,2010,8.05,% (computed from long-form sample counts),Total,75+
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,48.06,% (computed from long-form sample counts),Female,16+
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,9.93,% (computed from long-form sample counts),Female,16-19
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,46.83,% (computed from long-form sample counts),Female,20-24
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,68.74,% (computed from long-form sample counts),Female,25-29
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,69.84,% (computed from long-form sample counts),Female,30-34
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,71.7,% (computed from long-form sample counts),Female,35-39
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,72.88,% (computed from long-form sample counts),Female,40-44
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,69.43,% (computed from long-form sample counts),Female,45-49
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,52.32,% (computed from long-form sample counts),Female,50-54
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,37.03,% (computed from long-form sample counts),Female,55-59
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,25.45,% (computed from long-form sample counts),Female,60-64
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,20.63,% (computed from long-form sample counts),Female,65-69
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,13.08,% (computed from long-form sample counts),Female,70-74
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,4.89,% (computed from long-form sample counts),Female,75+
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,68.19,% (computed from long-form sample counts),Male,16+
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,14.64,% (computed from long-form sample counts),Male,16-19
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,58.43,% (computed from long-form sample counts),Male,20-24
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,87.55,% (computed from long-form sample counts),Male,25-29
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,91.08,% (computed from long-form sample counts),Male,30-34
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,91.05,% (computed from long-form sample counts),Male,35-39
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,90.24,% (computed from long-form sample counts),Male,40-44
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,88.56,% (computed from long-form sample counts),Male,45-49
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,83.77,% (computed from long-form sample counts),Male,50-54
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,73.12,% (computed from long-form sample counts),Male,55-59
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,43.39,% (computed from long-form sample counts),Male,60-64
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,34.61,% (computed from long-form sample counts),Male,65-69
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,22.97,% (computed from long-form sample counts),Male,70-74
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,9.64,% (computed from long-form sample counts),Male,75+
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,58.25,% (computed from long-form sample counts),Total,16+
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,12.43,% (computed from long-form sample counts),Total,16-19
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,52.87,% (computed from long-form sample counts),Total,20-24
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,78.49,% (computed from long-form sample counts),Total,25-29
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,80.73,% (computed from long-form sample counts),Total,30-34
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,81.67,% (computed from long-form sample counts),Total,35-39
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,81.82,% (computed from long-form sample counts),Total,40-44
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,79.22,% (computed from long-form sample counts),Total,45-49
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,68.19,% (computed from long-form sample counts),Total,50-54
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,55.06,% (computed from long-form sample counts),Total,55-59
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,34.43,% (computed from long-form sample counts),Total,60-64
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,27.48,% (computed from long-form sample counts),Total,65-69
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,17.89,% (computed from long-form sample counts),Total,70-74
+CHN,"NBS, 2020 Population Census long form: table 4-5 employed / table 1-4 population (10% sample)",Employment rate,合计,All industries,0,2020,7.02,% (computed from long-form sample counts),Total,75+
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,63.73,% (computed from long-form sample counts),Female,16+
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,32.04,% (computed from long-form sample counts),Female,16-19
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,69.34,% (computed from long-form sample counts),Female,20-24
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,82.09,% (computed from long-form sample counts),Female,25-29
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,83.19,% (computed from long-form sample counts),Female,30-34
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,84.4,% (computed from long-form sample counts),Female,35-39
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,84.82,% (computed from long-form sample counts),Female,40-44
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,80.05,% (computed from long-form sample counts),Female,45-49
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,62.41,% (computed from long-form sample counts),Female,50-54
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,53.8,% (computed from long-form sample counts),Female,55-59
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,40.58,% (computed from long-form sample counts),Female,60-64
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,27.6,% (computed from long-form sample counts),Female,65-69
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,13.86,% (computed from long-form sample counts),Female,70-74
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,5.63,% (computed from long-form sample counts),Female,75+
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,78.16,% (computed from long-form sample counts),Male,16+
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,34.8,% (computed from long-form sample counts),Male,16-19
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,76.22,% (computed from long-form sample counts),Male,20-24
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,95.78,% (computed from long-form sample counts),Male,25-29
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,97.04,% (computed from long-form sample counts),Male,30-34
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,96.95,% (computed from long-form sample counts),Male,35-39
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,96.5,% (computed from long-form sample counts),Male,40-44
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,95.14,% (computed from long-form sample counts),Male,45-49
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,89.77,% (computed from long-form sample counts),Male,50-54
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,80.4,% (computed from long-form sample counts),Male,55-59
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,58.26,% (computed from long-form sample counts),Male,60-64
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,44.81,% (computed from long-form sample counts),Male,65-69
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,25.57,% (computed from long-form sample counts),Male,70-74
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,11.31,% (computed from long-form sample counts),Male,75+
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,70.96,% (computed from long-form sample counts),Total,16+
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,33.47,% (computed from long-form sample counts),Total,16-19
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,72.76,% (computed from long-form sample counts),Total,20-24
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,88.89,% (computed from long-form sample counts),Total,25-29
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,90.16,% (computed from long-form sample counts),Total,30-34
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,90.75,% (computed from long-form sample counts),Total,35-39
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,90.71,% (computed from long-form sample counts),Total,40-44
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,87.66,% (computed from long-form sample counts),Total,45-49
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,76.31,% (computed from long-form sample counts),Total,50-54
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,67.14,% (computed from long-form sample counts),Total,55-59
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,49.52,% (computed from long-form sample counts),Total,60-64
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,36.25,% (computed from long-form sample counts),Total,65-69
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,19.66,% (computed from long-form sample counts),Total,70-74
+CHN,"NBS, 2010 Population Census long-form table 4-2 (10% sample)",Labour force participation rate,合计,All industries,0,2010,8.15,% (computed from long-form sample counts),Total,75+

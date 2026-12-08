@@ -10,7 +10,7 @@ import time
 
 import pandas as pd
 
-from common import RAW, get, save_tidy
+from common import JAPAN, MISMATCH, RAW, get, save_tidy
 
 API = "https://www.stat-search.boj.or.jp/api/v1/"
 # Employment conditions DI, all firm sizes, actual result (not the forecast). The first digit after
@@ -77,10 +77,11 @@ def main() -> None:
                 break
 
     df = pd.DataFrame(rows)
+    df["country"] = JAPAN
     df["source"] = "Bank of Japan Tankan"
     df["indicator"] = "Employment conditions DI (all firm sizes, actual)"
     df["unit"] = "% points (excessive minus insufficient)"
-    save_tidy(df, "boj_tankan_employment_di")
+    save_tidy(df, f"{MISMATCH}/boj_tankan_employment_di")
 
 
 if __name__ == "__main__":

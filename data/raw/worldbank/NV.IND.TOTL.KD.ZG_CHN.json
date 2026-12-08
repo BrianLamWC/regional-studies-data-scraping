@@ -1,0 +1,1068 @@
+[
+ {
+  "page": 1,
+  "pages": 1,
+  "per_page": 500,
+  "total": 66,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2025",
+   "value": 4.49886734073735,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2024",
+   "value": 5.04781396356191,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2023",
+   "value": 4.37235835889376,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2022",
+   "value": 2.30106037567982,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2021",
+   "value": 8.20876799949109,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2020",
+   "value": 2.13483030055686,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2019",
+   "value": 4.55179328477682,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2018",
+   "value": 5.79240682708053,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2017",
+   "value": 5.86828950808649,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2016",
+   "value": 6.03148306002998,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2015",
+   "value": 5.92676376353094,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2014",
+   "value": 7.15556542239048,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2013",
+   "value": 7.98721429144997,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2012",
+   "value": 8.36364040540687,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2011",
+   "value": 10.688675198169,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2010",
+   "value": 12.6835956978182,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2009",
+   "value": 10.2928049837293,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2008",
+   "value": 9.83898990643209,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2007",
+   "value": 15.0507142544964,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2006",
+   "value": 13.4506955386675,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2005",
+   "value": 12.1283913131913,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2004",
+   "value": 11.1459223312276,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2003",
+   "value": 12.6672364940193,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2002",
+   "value": 9.89474877514425,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2001",
+   "value": 8.49127053338852,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2000",
+   "value": 9.47384143344297,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1999",
+   "value": 8.20314797015187,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1998",
+   "value": 8.90305363342006,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1997",
+   "value": 10.4780306838481,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1996",
+   "value": 12.092198280171,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1995",
+   "value": 13.8251597402696,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1994",
+   "value": 18.1416635946481,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1993",
+   "value": 19.7446198931584,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1992",
+   "value": 21.0340456614783,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1991",
+   "value": 13.7853704640892,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1990",
+   "value": 3.174669461284,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1989",
+   "value": 3.74883612961973,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1988",
+   "value": 14.339171713887,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1987",
+   "value": 13.5953708683867,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1986",
+   "value": 10.2182127660332,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1985",
+   "value": 18.4001771528784,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1984",
+   "value": 14.4234638850028,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1983",
+   "value": 10.3838938674569,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1982",
+   "value": 5.57546462397582,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1981",
+   "value": 1.88329389307282,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1980",
+   "value": 13.4896071437144,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1979",
+   "value": 8.22470012999999,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1978",
+   "value": 15.295063636408,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1977",
+   "value": 13.2000000070989,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1976",
+   "value": -2.39999999438784,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1975",
+   "value": 15.6999999833214,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1974",
+   "value": 1.40000000204306,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1973",
+   "value": 8.3000000036413,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1972",
+   "value": 6.70000001665481,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1971",
+   "value": 12.3999999967972,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1970",
+   "value": 34.5999999834497,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1969",
+   "value": 33.0000000362274,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1968",
+   "value": -9.2000000269654,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1967",
+   "value": -14.2999999948684,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1966",
+   "value": 22.1999999845016,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1965",
+   "value": 24.0000000212874,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1964",
+   "value": 25.500000020199,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1963",
+   "value": 14.4999999876715,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1962",
+   "value": -10.5999999703538,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1961",
+   "value": -41.9000000129469,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1960",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  }
+ ]
+]

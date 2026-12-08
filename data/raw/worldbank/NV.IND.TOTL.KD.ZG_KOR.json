@@ -1,0 +1,1068 @@
+[
+ {
+  "page": 1,
+  "pages": 1,
+  "per_page": 500,
+  "total": 66,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2025",
+   "value": 0.189771346172336,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2024",
+   "value": 2.92256343059236,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2023",
+   "value": 1.04038737225088,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2022",
+   "value": 2.24473406357141,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2021",
+   "value": 5.00445073087525,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2020",
+   "value": -1.32907449221811,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2019",
+   "value": 0.315522408715623,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2018",
+   "value": 2.25568940373499,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2017",
+   "value": 4.66278989322626,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2016",
+   "value": 3.06098206693517,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2015",
+   "value": 2.58527410344551,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2014",
+   "value": 3.16418017796067,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2013",
+   "value": 3.39082033391679,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2012",
+   "value": 1.5166520190503,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2011",
+   "value": 3.6220352421153,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2010",
+   "value": 10.8048780704406,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2009",
+   "value": -0.878206804226139,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2008",
+   "value": 2.3529246854403,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2007",
+   "value": 6.71027395270372,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2006",
+   "value": 6.26486615881521,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2005",
+   "value": 4.31261232694335,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2004",
+   "value": 8.36206029756931,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2003",
+   "value": 5.40178913686522,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2002",
+   "value": 8.25979933579602,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2001",
+   "value": 3.50977772961039,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2000",
+   "value": 11.9844737888988,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1999",
+   "value": 13.6839013341537,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1998",
+   "value": -7.86431085969386,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1997",
+   "value": 5.11886883823031,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1996",
+   "value": 8.35187561493575,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1995",
+   "value": 11.0818252474437,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1994",
+   "value": 10.2371714933774,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1993",
+   "value": 7.86078086241679,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1992",
+   "value": 4.42734966335469,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1991",
+   "value": 13.3910925106258,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1990",
+   "value": 13.6279952881934,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1989",
+   "value": 5.99234077717155,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1988",
+   "value": 12.2179502142857,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1987",
+   "value": 17.5212654187991,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1986",
+   "value": 14.8512200324586,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1985",
+   "value": 7.93134423277415,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1984",
+   "value": 17.3436422166828,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1983",
+   "value": 18.5800710892728,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1982",
+   "value": 6.61611731634426,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1981",
+   "value": 5.97398835636646,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1980",
+   "value": -1.21767964770966,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1979",
+   "value": 8.53268078699865,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1978",
+   "value": 25.3416896825562,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1977",
+   "value": 17.6204261512691,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1976",
+   "value": 18.3825407632626,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1975",
+   "value": 11.6789947651473,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1974",
+   "value": 15.2143532811064,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1973",
+   "value": 28.1275002716583,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1972",
+   "value": 11.1525072701574,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1971",
+   "value": 13.0289324154627,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1970",
+   "value": 13.8281194261536,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1969",
+   "value": 20.5525365817459,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1968",
+   "value": 22.9077667133207,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1967",
+   "value": 21.9883948372398,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1966",
+   "value": 17.7993526584526,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1965",
+   "value": 21.2687341754135,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1964",
+   "value": 10.088369439028,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1963",
+   "value": 14.9016186704962,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1962",
+   "value": 16.5222253252153,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1961",
+   "value": 6.32142028133033,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.IND.TOTL.KD.ZG",
+    "value": "Industry (including construction), value added (annual % growth)"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "1960",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  }
+ ]
+]

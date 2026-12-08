@@ -1,0 +1,129 @@
+dimension,code,name,name_en
+tab,01,実数(人口),Actual number
+cat01,000,全産業,All industries
+cat01,001,農業，林業,Agriculture and forestry
+cat01,004,非農林業,Non-agricultural industries
+cat02,0,総数,Both sexes
+cat02,1,男,Male
+cat02,2,女,Female
+cat03,00,総数,Total
+cat03,16,自営業主・家族従業者,Self-employed worker and Family worker
+cat03,01,自営業主,Self-employed worker
+cat03,02,雇有業主,Self-employed worker with employee
+cat03,03,雇無業主,Self-employed worker without employee
+cat03,04,一般雇無業主,Ordinary without employee (self-employed worker without employee)
+cat03,05,内職者,Pieceworker at home
+cat03,06,家族従業者,Family worker
+cat03,07,家族従業者のうち週１～14時間,Less than 15 hours (family worker)
+cat03,08,雇用者,Employee
+cat03,09,常雇,Long-term employee
+cat03,10,一般常雇,Ordinary employee
+cat03,17,無期の契約,Indefinite duration contract
+cat03,18,有期の契約,Limited duration contract
+cat03,11,役員,Executive of company or corporation
+cat03,12,臨時雇,Temporary employee
+cat03,13,日雇,Daily employee
+cat04,00,15歳以上,15 years old or more
+cat04,27,15～64歳,15 to 64 years old
+cat04,01,15～24歳,15 to 24 years old
+cat04,02,15～19歳,15 to 19 years old
+cat04,03,15～17歳,15 to 17 years old
+cat04,04,18・19歳,18 to 19 years old
+cat04,05,20～24歳,20 to 24 years old
+cat04,35,20・21歳,20 to 21 years old
+cat04,36,22～24歳,22 to 24 years old
+cat04,06,25～34歳,25 to 34 years old
+cat04,07,25～29歳,25 to 29 years old
+cat04,08,30～34歳,30 to 34 years old
+cat04,09,35～44歳,35 to 44 years old
+cat04,10,35～39歳,35 to 39 years old
+cat04,11,40～44歳,40 to 44 years old
+cat04,23,40～54歳,40 to 54 years old
+cat04,12,45～54歳,45 to 54 years old
+cat04,13,45～49歳,45 to 49 years old
+cat04,14,50～54歳,50 to 54 years old
+cat04,15,55～64歳,55 to 64 years old
+cat04,16,55～59歳,55 to 59 years old
+cat04,17,60～64歳,60 to 64 years old
+cat04,18,65歳以上,65 years old or more
+cat04,19,65～69歳,65 to 69 years old
+cat04,20,70歳以上,70 years old or more
+cat04,28,70～74歳,70 to 74 years old
+cat04,29,75歳以上,75 years old or more
+cat04,30,75～79歳,75 to 79 years old
+cat04,31,80～84歳,80 to 84 years old
+cat04,32,85歳以上,85 years old or more
+area,00000,全国,All Japan
+time,1953000000,1953年,1953
+time,1954000000,1954年,1954
+time,1955000000,1955年,1955
+time,1956000000,1956年,1956
+time,1957000000,1957年,1957
+time,1958000000,1958年,1958
+time,1959000000,1959年,1959
+time,1960000000,1960年,1960
+time,1961000000,1961年,1961
+time,1962000000,1962年,1962
+time,1963000000,1963年,1963
+time,1964000000,1964年,1964
+time,1965000000,1965年,1965
+time,1966000000,1966年,1966
+time,1967000000,1967年,1967
+time,1968000000,1968年,1968
+time,1969000000,1969年,1969
+time,1970000000,1970年,1970
+time,1971000000,1971年,1971
+time,1972000000,1972年,1972
+time,1973000000,1973年,1973
+time,1974000000,1974年,1974
+time,1975000000,1975年,1975
+time,1976000000,1976年,1976
+time,1977000000,1977年,1977
+time,1978000000,1978年,1978
+time,1979000000,1979年,1979
+time,1980000000,1980年,1980
+time,1981000000,1981年,1981
+time,1982000000,1982年,1982
+time,1983000000,1983年,1983
+time,1984000000,1984年,1984
+time,1985000000,1985年,1985
+time,1986000000,1986年,1986
+time,1987000000,1987年,1987
+time,1988000000,1988年,1988
+time,1989000000,1989年,1989
+time,1990000000,1990年,1990
+time,1991000000,1991年,1991
+time,1992000000,1992年,1992
+time,1993000000,1993年,1993
+time,1994000000,1994年,1994
+time,1995000000,1995年,1995
+time,1996000000,1996年,1996
+time,1997000000,1997年,1997
+time,1998000000,1998年,1998
+time,1999000000,1999年,1999
+time,2000000000,2000年,2000
+time,2001000000,2001年,2001
+time,2002000000,2002年,2002
+time,2003000000,2003年,2003
+time,2004000000,2004年,2004
+time,2005000000,2005年,2005
+time,2006000000,2006年,2006
+time,2007000000,2007年,2007
+time,2008000000,2008年,2008
+time,2009000000,2009年,2009
+time,2010000000,2010年,2010
+time,2011000000,2011年,2011
+time,2012000000,2012年,2012
+time,2013000000,2013年,2013
+time,2014000000,2014年,2014
+time,2015000000,2015年,2015
+time,2016000000,2016年,2016
+time,2017000000,2017年,2017
+time,2018000000,2018年,2018
+time,2019000000,2019年,2019
+time,2020000000,2020年,2020
+time,2021000000,2021年,2021
+time,2022000000,2022年,2022
+time,2023000000,2023年,2023
+time,2024000000,2024年,2024
+time,2025000000,2025年,2025

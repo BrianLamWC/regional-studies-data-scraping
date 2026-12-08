@@ -8,7 +8,7 @@ import unicodedata
 
 import pandas as pd
 
-from common import RAW, download, save_tidy
+from common import BACKGROUND, JAPAN, RAW, download, save_tidy
 
 BASE = "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/"
 SOURCE = "Cabinet Office ESRI national accounts (2024 annual estimates, 2020 base)"
@@ -97,7 +97,7 @@ def main() -> None:
     for file, sheet, indicator in TABLES:
         path = download(BASE + file, RAW / "esri" / file)
         frames.append(parse(path, sheet, indicator))
-    save_tidy(pd.concat(frames), "esri_by_industry")
+    save_tidy(pd.concat(frames).assign(country=JAPAN), f"{BACKGROUND}/esri_by_industry")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,1068 @@
+[
+ {
+  "page": 1,
+  "pages": 1,
+  "per_page": 500,
+  "total": 66,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2025",
+   "value": 3.93645437931254,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2024",
+   "value": 3.67001912170994,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2023",
+   "value": 4.05214540406106,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2022",
+   "value": 4.20349881765986,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2021",
+   "value": 7.07379636467689,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2020",
+   "value": 3.13108456213685,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2019",
+   "value": 3.07679355819765,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2018",
+   "value": 3.48291750027343,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2017",
+   "value": 3.96129100204894,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2016",
+   "value": 3.277813557195,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2015",
+   "value": 3.89852146595599,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2014",
+   "value": 4.0504682356524,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2013",
+   "value": 3.80719982961759,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2012",
+   "value": 4.46654195502873,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2011",
+   "value": 4.17428925115159,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2010",
+   "value": 4.25106968475744,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2009",
+   "value": 4.00242578377865,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2008",
+   "value": 5.15600466440844,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2007",
+   "value": 3.52364990331964,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2006",
+   "value": 4.75527829821712,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2005",
+   "value": 5.07391439919623,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2004",
+   "value": 6.10501996847748,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2003",
+   "value": 2.37205636721505,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2002",
+   "value": 2.69994655383094,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2001",
+   "value": 2.63807123948794,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "2000",
+   "value": 2.32851803413632,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1999",
+   "value": 2.73137330260631,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1998",
+   "value": 3.43299456746351,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1997",
+   "value": 3.43664044305703,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1996",
+   "value": 5.03989390295152,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1995",
+   "value": 4.9426425389323,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1994",
+   "value": 3.94554573292669,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1993",
+   "value": 4.64917940921303,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1992",
+   "value": 4.65100301991561,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1991",
+   "value": 2.35353019273137,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1990",
+   "value": 7.32773214075519,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1989",
+   "value": 3.07499973297958,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1988",
+   "value": 2.54393309464689,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1987",
+   "value": 4.70418469097551,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1986",
+   "value": 3.31868728497318,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1985",
+   "value": 1.84387944640558,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1984",
+   "value": 12.880613450997,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1983",
+   "value": 8.32589346997361,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1982",
+   "value": 11.5288242668219,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1981",
+   "value": 6.98253440682892,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1980",
+   "value": -1.48246964539173,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1979",
+   "value": 6.13443147999995,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1978",
+   "value": -1.1121207175876,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1977",
+   "value": -2.19999999611453,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1976",
+   "value": -1.80000000691038,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1975",
+   "value": 2.00000000872909,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1974",
+   "value": 4.09999999749866,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1973",
+   "value": 9.00000000171084,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1972",
+   "value": -0.900000011097944,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1971",
+   "value": 1.90000000670261,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1970",
+   "value": 7.70000000471256,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1969",
+   "value": 0.799999988864613,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1968",
+   "value": -1.59999999121118,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1967",
+   "value": 1.89999999446148,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1966",
+   "value": 7.20000000622063,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1965",
+   "value": 9.6999999952989,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1964",
+   "value": 12.900000008736,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1963",
+   "value": 11.3000000000367,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1962",
+   "value": 4.49999999533451,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1961",
+   "value": 1.40000000553681,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NV.AGR.TOTL.KD.ZG",
+    "value": "Agriculture, forestry, and fishing, value added (annual % growth)"
+   },
+   "country": {
+    "id": "CN",
+    "value": "China"
+   },
+   "countryiso3code": "CHN",
+   "date": "1960",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  }
+ ]
+]

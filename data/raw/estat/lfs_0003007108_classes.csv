@@ -1,0 +1,140 @@
+dimension,code,name,name_en
+tab,01,実数(人口),Actual number
+cat01,00,全産業,All industries
+cat01,01,農業，林業,Agriculture and Forestry
+cat01,02,農業,Agriculture
+cat01,03,林業,Forestry
+cat01,04,非農林業,Non-agricultural industries
+cat01,05,漁業,Fisheries
+cat01,06,漁業（水産養殖業を除く）,"Fisheries, except aquaculture"
+cat01,07,水産養殖業,Aquaculture
+cat01,08,鉱業，採石業，砂利採取業,Mining and quarrying of stone and gravel
+cat01,09,建設業,Construction
+cat01,10,製造業,Manufacturing
+cat01,11,食料品製造業,Manufacture of food
+cat01,12,飲料・たばこ・飼料製造業,"Manufacture of beverages, tobacco and feed"
+cat01,13,繊維工業,Manufacture of textile mill products
+cat01,14,木材・木製品製造業（家具を除く）,"Manufacture of lumber and wood products, except furniture"
+cat01,15,家具・装備品製造業,Manufacture of furniture and fixtures
+cat01,16,パルプ・紙・紙加工品製造業,"Manufacture of pulp, paper and paper products"
+cat01,17,印刷・同関連業,Printing and allied industries
+cat01,18,化学工業,Manufacture of chemical and allied products
+cat01,19,石油製品・石炭製品製造業,Manufacture of petroleum and coal products
+cat01,20,プラスチック製品製造業（別掲を除く）,"Manufacture of plastic products, except otherwise classified"
+cat01,21,ゴム製品製造業,Manufacture of rubber products
+cat01,22,なめし革・同製品・毛皮製造業,"Manufacture of leather tanning, leather products and fur skins"
+cat01,23,窯業・土石製品製造業,"Manufacture of ceramic, stone and clay products"
+cat01,24,鉄鋼業,Manufacture of iron and steel
+cat01,25,非鉄金属製造業,Manufacture of non-ferrous metals and products
+cat01,26,金属製品製造業,Manufacture of fabricated metal products
+cat01,27,はん用機械器具製造業,Manufacture of general-purpose machinery
+cat01,28,生産用機械器具製造業,Manufacture of production machinery
+cat01,29,業務用機械器具製造業,Manufacture of business oriented machinery
+cat01,30,電子部品・デバイス・電子回路製造業,"Electronic parts, devices and electronic circuits"
+cat01,31,電気機械器具製造業,"Manufacture of electrical machinery, equipment and supplies"
+cat01,32,情報通信機械器具製造業,Manufacture of information and communication electronics equipment
+cat01,33,輸送用機械器具製造業,Manufacture of transportation equipment
+cat01,34,その他の製造業,Miscellaneous manufacturing industries
+cat01,35,電気・ガス・熱供給・水道業,"Electricity, gas, heat supply and water"
+cat01,36,情報通信業,Information and communications
+cat01,37,通信業,Communications
+cat01,38,放送業,Broadcasting
+cat01,39,情報サービス業,Information services
+cat01,40,インターネット附随サービス業,Internet based services
+cat01,41,映像・音声・文字情報制作業,"Video picture, sound information, character information production and distribution"
+cat01,42,運輸業，郵便業,Transport and postal activities
+cat01,43,鉄道業,Railway transport
+cat01,44,道路旅客運送業,Road passenger transport
+cat01,45,道路貨物運送業,Road freight transport
+cat01,46,水運業,Water transport
+cat01,47,航空運輸業,Air transport
+cat01,48,倉庫業,Warehousing
+cat01,49,運輸に附帯するサービス業,Services incidental to transport
+cat01,50,郵便業（信書便事業を含む）,"Postal activities, including mail delivery"
+cat01,51,卸売業，小売業,Wholesale and retail trade
+cat01,52,卸売業,Wholesale trade
+cat01,53,各種商品小売業,"Retail trade, general merchandise"
+cat01,54,織物・衣服・身の回り品小売業,"Retail trade(dry goods, apparel and apparel accessories)"
+cat01,55,飲食料品小売業,Retail trade(food and beverage)
+cat01,56,機械器具小売業,Machinery and equipment
+cat01,57,その他の小売業,Miscellaneous retail trade
+cat01,58,金融業，保険業,Finance and insurance
+cat01,59,不動産業，物品賃貸業,Real estate and goods rental and leasing
+cat01,60,不動産業,Real estate
+cat01,61,物品賃貸業,Goods rental and leasing
+cat01,62,学術研究，専門・技術サービス業,"Scientific research, professional and technical services"
+cat01,63,学術・開発研究機関,Scientific and development research institutes
+cat01,64,専門サービス業（他に分類されないもの）,"Professional services, N.E.C"
+cat01,65,広告業,Advertising
+cat01,66,技術サービス業（他に分類されないもの）,"Technical services, N.E.C"
+cat01,67,宿泊業，飲食サービス業,"Accommodations, eating and drinking services"
+cat01,68,宿泊業,Accommodations
+cat01,69,飲食店,Eating and drinking services
+cat01,70,持ち帰り・配達飲食サービス業,Food take out and delivery services
+cat01,71,生活関連サービス業，娯楽業,Living-related and personal services and amusement services
+cat01,72,洗濯・理容・美容・浴場業,"Laundry, beauty and bath services"
+cat01,73,その他の生活関連サービス業,Miscellaneous living-related and personal services
+cat01,74,娯楽業,Services for amusement and hobbies
+cat01,75,教育，学習支援業,"Education, learning support"
+cat01,76,学校教育,School education
+cat01,77,その他の教育，学習支援業,"Miscellaneous education, learning support"
+cat01,78,医療，福祉,"Medical, Health care and welfare"
+cat01,79,医療業,Medical and other health services
+cat01,80,保健衛生,Public health and hygiene
+cat01,81,社会保険・社会福祉・介護事業,"Social insurance, social welfare and care services"
+cat01,82,複合サービス事業,Compound services
+cat01,83,郵便局,"Postal services, except otherwise classified"
+cat01,84,協同組合（他に分類されないもの）,"Cooperative associations, N.E.C"
+cat01,85,サービス業（他に分類されないもの）,"Services, N.E.C"
+cat01,86,廃棄物処理業,Waste disposal business
+cat01,87,自動車整備業,Automobile maintenance services
+cat01,88,機械等修理業(別掲を除く),"Machine, etc. repair services, except otherwise classified"
+cat01,89,職業紹介・労働者派遣業,Employment and worker dispatching services
+cat01,90,その他の事業サービス業,Miscellaneous business services
+cat01,91,政治・経済・文化団体,"Political, business and cultural organizations"
+cat01,92,宗教,Religion
+cat01,93,その他のサービス業,Miscellaneous services
+cat01,94,外国公務,Foreign governments and international agencies in Japan
+cat01,95,公務（他に分類されるものを除く）,"Government, except elsewhere classified"
+cat01,96,国家公務,National Government services
+cat01,97,地方公務,Local Government services
+cat01,98,分類不能の産業,Industries unable to classify
+cat02,0,総数,Both sexes
+cat02,1,男,Male
+cat02,2,女,Female
+cat03,00,15歳以上,15 years old or more
+cat03,02,15～19歳,15 to 19 years old
+cat03,05,20～24歳,20 to 24 years old
+cat03,07,25～29歳,25 to 29 years old
+cat03,08,30～34歳,30 to 34 years old
+cat03,10,35～39歳,35 to 39 years old
+cat03,11,40～44歳,40 to 44 years old
+cat03,13,45～49歳,45 to 49 years old
+cat03,14,50～54歳,50 to 54 years old
+cat03,15,55～64歳,55 to 64 years old
+cat03,16,55～59歳,55 to 59 years old
+cat03,17,60～64歳,60 to 64 years old
+cat03,18,65歳以上,65 years old or more
+cat03,19,65～69歳,65 to 69 years old
+cat03,20,70歳以上,70 years old or more
+cat03,27,15～64歳,15 to 64 years old
+area,00000,全国,All Japan
+time,2007000000,2007年,2007
+time,2008000000,2008年,2008
+time,2009000000,2009年,2009
+time,2010000000,2010年,2010
+time,2011000000,2011年,2011
+time,2012000000,2012年,2012
+time,2013000000,2013年,2013
+time,2014000000,2014年,2014
+time,2015000000,2015年,2015
+time,2016000000,2016年,2016
+time,2017000000,2017年,2017
+time,2018000000,2018年,2018
+time,2019000000,2019年,2019
+time,2020000000,2020年,2020
+time,2021000000,2021年,2021
+time,2022000000,2022年,2022
+time,2023000000,2023年,2023
+time,2024000000,2024年,2024
+time,2025000000,2025年,2025
