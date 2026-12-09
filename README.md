@@ -23,8 +23,9 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python scripts/fetch_ilo.py
 .venv/bin/python scripts/fetch_un_wpp.py
 .venv/bin/python scripts/fetch_worldbank.py
-# Charts (Japan)
-.venv/bin/python scripts/make_charts.py
+# Charts
+.venv/bin/python scripts/make_charts.py              # Japan charts
+.venv/bin/python scripts/make_job_change_slide.py    # three-country slides: job change 2015-2025, population vs employment-rate effect
 ```
 
 The two `fetch_estat_*` scripts need a free e-Stat app ID. Register at [e-stat.go.jp](https://www.e-stat.go.jp/api/), then put the ID in a `.env` file in the repo root (it's gitignored):
@@ -67,6 +68,7 @@ Chart names start with the analysis they belong to (`4a1`, `4b`, `5a` …), in s
 | `fetch_un_wpp.py` | UN World Population Prospects 2024 | `background/un_wpp_population.csv` | Population by sex × 5-year age group, working-age population and share, 1950–2100 |
 | `fetch_worldbank.py` | World Bank WDI | `background/worldbank.csv` | GDP per capita and per worker (PPP), unemployment, fertility, employment shares, 1960–2025. A stand-in for subgroup 1's GDP and employment files |
 | `make_charts.py` | the Japan rows of the files above | `charts/<folder>/*.png` | The charts listed above |
+| `make_job_change_slide.py` | Japan LFS, Korea OECD, China ILO + census, UN WPP files above | `charts/4_new_jobs/4c_job_change_population_vs_rate.png` and `.csv`, `4c1_job_change_effects_all_ages.png`, `4c2_job_change_by_age_group.png` | Change in employment 2015–2025 split into population and employment-rate effects, all ages and by 15–29 / 30–59 / 60+: both parts on one slide (4c) or one part per slide (4c1, 4c2; 4c2 shows each age group's change and the all-ages net change as a % of the country's 2015 employment, on one scale). 4c1 and 4c2 are drawn without title, subtitle or source, which the script prints for the slide. China's age split inside the ILO's bands uses the census age profile |
 
 Every CSV has the same columns, so the files can be stacked:
 

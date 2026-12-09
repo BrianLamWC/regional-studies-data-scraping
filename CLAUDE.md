@@ -22,6 +22,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt   # one-time 
 .venv/bin/python scripts/parse_china_data_sheet.py # group's China data sheet: youth unemployment, Zhaopin, shortage rankings; run after the two fetch_nbs_* scripts
 .venv/bin/python scripts/fetch_ilo.py         # ILO modelled estimates for JPN/KOR/CHN
 .venv/bin/python scripts/make_charts.py       # Japan charts, charts/<analysis>/*.png, built only from data/processed/
+.venv/bin/python scripts/make_job_change_slide.py  # three-country slides 4c, 4c1, 4c2 (population vs employment-rate effect); --table prints the numbers only
 ```
 
 ## Architecture
@@ -34,7 +35,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt   # one-time 
   - The OECD and ILO files label sectors with ISIC Rev. 4 section letters (`ISIC4` in `common.py`). Every file with sex × age splits follows the Japan LFS file names (`*_employment`, `*_employment_rates`, `*_unemployment_rate`), so the countries stack.
   - Optional trailing `sex` and `age` columns (`OPTIONAL_COLUMNS` in `common.py`), written only by sources that split by them. `save_tidy` adds them when present.
 - **Focus sectors** are the `FOCUS_ESRI` / `FOCUS_TANKAN` / `LFS_FOCUS` constants in `make_charts.py`. They are a proposal the group has not confirmed yet.
-- **Chart names** start with the Group 2 analysis they serve, in suggested slide order: `4a1`–`4a2` (#4 who got the new jobs), `4b` (#4b who isn't working), `5a`–`5e` (#5 the mismatch map). Charts in `background/` have no number. Their titles are computed from the data, so check a title still holds when the data changes.
+- **Chart names** start with the Group 2 analysis they serve, in suggested slide order: `4a1`–`4a2` and `4c` (#4 who got the new jobs; `4c1` and `4c2` are 4c's two parts as separate slides), `4b` (#4b who isn't working), `5a`–`5e` (#5 the mismatch map). Charts in `background/` have no number. Their titles are computed from the data, so check a title still holds when the data changes.
 - **e-Stat:** the app ID goes in `.env` as `ESTAT_APP_ID` (gitignored).
   - Some statistics are not in the e-Stat database. `getStatsList` returns nothing for Hello Work (`00450222`), for example. Those are Excel files: find them with the `getDataCatalog` API (file catalogue), then download them.
   - The current Hello Work file is replaced monthly, so look it up by name and take the highest `statInfId`. Never hardcode its ID.
